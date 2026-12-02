@@ -1,0 +1,9 @@
+[
+  {"id": "MATH101", "name": "Calculus I",          "weight": 1, "needs": ["CS201"],              "meta": {"credits": 3}},
+  {"id": "MATH102", "name": "Calculus II",         "weight": 1, "needs": ["MATH101"],            "meta": {"credits": 3}},
+  {"id": "MATH201", "name": "Linear Algebra",      "weight": 1, "needs": ["MATH101"],            "meta": {"credits": 3}},
+  {"id": "CS101",   "name": "Intro to Programming","weight": 1, "needs": [],                     "meta": {"credits": 3}},
+  {"id": "CS102",   "name": "Data Structures",     "weight": 1, "needs": ["CS101"],              "meta": {"credits": 3}},
+  {"id": "CS201",   "name": "Algorithms",          "weight": 1, "needs": ["CS102", "MATH201"],   "meta": {"credits": 3}},
+  {"id": "CS301",   "name": "Operating Systems",   "weight": 1, "needs": ["CS201"],              "meta": {"credits": 4}}
+]

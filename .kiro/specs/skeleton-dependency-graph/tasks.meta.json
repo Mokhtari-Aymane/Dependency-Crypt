@@ -1,0 +1,497 @@
+{
+  "pbtResults": {
+    "6.2 Write property test for topological order in `tests/test_properties.py`": {
+      "status": "passed",
+      "lastRunTimestamp": 1795824867654
+    },
+    "7.2 Write property test for critical items and slack in `tests/test_properties.py`": {
+      "status": "passed",
+      "lastRunTimestamp": 1795825079532
+    },
+    "7.3 Write property test for total duration in `tests/test_properties.py`": {
+      "status": "passed",
+      "lastRunTimestamp": 1795825421375
+    },
+    "9.2 Write property test for `plan` in `tests/test_properties.py`": {
+      "status": "passed",
+      "lastRunTimestamp": 1795826405693
+    }
+  },
+  "executionHistory": {
+    "1. Set up package structure and error hierarchy": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209155
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823226148
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823309319
+      }
+    ],
+    "2.1 Write the `Item` frozen dataclass in `skeleton/_models.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209264
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823218703
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823433599
+      }
+    ],
+    "2.2 Write unit tests for `Item` in `tests/test_models.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209347
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823437646
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823576763
+      }
+    ],
+    "3.1 Write the `Graph` class in `skeleton/_models.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209434
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823439480
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823578785
+      }
+    ],
+    "3.2 Add `Graph.from_json` class method in `skeleton/_models.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209499
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823583005
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824389595
+      }
+    ],
+    "3.3 Write unit tests for `Graph` in `tests/test_models.py` and `tests/test_validation.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209568
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824397771
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824907710
+      }
+    ],
+    "4. Implement `Report` frozen dataclass": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209635
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823220590
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823435632
+      }
+    ],
+    "5. Checkpoint — verify package imports and data models": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209691
+      }
+    ],
+    "6.1 Implement `topological_order` in `skeleton/_algorithms.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209772
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823584894
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824391572
+      }
+    ],
+    "6.2 Write property test for topological order in `tests/test_properties.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209843
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824399629
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824909801
+      }
+    ],
+    "6.3 Implement `layers` in `skeleton/_algorithms.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823209941
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823586772
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824393518
+      }
+    ],
+    "6.4 Implement `ancestors` and `descendants` in `skeleton/_algorithms.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210018
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823588642
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824395417
+      }
+    ],
+    "6.5 Implement `bottleneck` in `skeleton/_algorithms.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210095
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824401564
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824911649
+      }
+    ],
+    "6.6 Write unit tests for algorithms in `tests/test_algorithms.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210163
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824913878
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825032083
+      }
+    ],
+    "7.1 Implement `analyze` in `skeleton/_algorithms.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210230
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824915949
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825034008
+      }
+    ],
+    "7.2 Write property test for critical items and slack in `tests/test_properties.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210313
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825036240
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825557403
+      }
+    ],
+    "7.3 Write property test for total duration in `tests/test_properties.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210376
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825038419
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825559546
+      }
+    ],
+    "7.4 Implement `delay_effect` in `skeleton/_algorithms.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210455
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825040453
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825561548
+      }
+    ],
+    "7.5 Implement `explain` in `skeleton/_algorithms.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210523
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825042454
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825563552
+      }
+    ],
+    "7.6 Write unit tests for schedule analysis in `tests/test_schedule.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210593
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825565894
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795826022384
+      }
+    ],
+    "8. Checkpoint — verify algorithm correctness": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210658
+      }
+    ],
+    "9.1 Implement `plan` in `skeleton/_algorithms.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210760
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825567877
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795826024419
+      }
+    ],
+    "9.2 Write property test for `plan` in `tests/test_properties.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210838
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795826028752
+      }
+    ],
+    "9.3 Write unit tests for `plan` in `tests/test_plan.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210903
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795826030923
+      }
+    ],
+    "10.1 Implement `to_dot` in `skeleton/_export.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823210979
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825569845
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795826026385
+      }
+    ],
+    "10.2 Write unit tests for `to_dot` in `tests/test_export.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823211040
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795826033101
+      }
+    ],
+    "11.1 Populate `skeleton/__init__.py` with re-exports": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823211109
+      },
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795826035084
+      }
+    ],
+    "11.2 Verify the 350-line source budget": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823211174
+      }
+    ],
+    "12.1 Add `valid_graphs()` Hypothesis composite strategy to `tests/test_properties.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823211244
+      }
+    ],
+    "12.2 Write property test for cycle detection in `tests/test_properties.py`": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823211309
+      }
+    ],
+    "13. Final checkpoint — full test suite green": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823211481
+      }
+    ],
+    "2. Implement the `Item` frozen dataclass": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795823576843
+      }
+    ],
+    "3. Implement `Graph` construction and validation": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795824907797
+      }
+    ],
+    "6. Implement graph analysis algorithms": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795825032181
+      }
+    ],
+    "7. Implement schedule analysis (CPM)": [
+      {
+        "executionId": "8b2af4ea-317f-47ee-81c4-9fad7c75d7b3",
+        "chatSessionId": "sess_04dbadd1-8bb4-4039-a625-5d1f946d8b70",
+        "timestamp": 1795826022460
+      }
+    ]
+  }
+}
