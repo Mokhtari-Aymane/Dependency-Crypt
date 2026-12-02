@@ -19,6 +19,7 @@ if str(_root) not in sys.path:
     sys.path.insert(0, str(_root))
 
 import skeleton
+from halloween_ui.theme import decoration_markup, inject_theme
 
 # ---------------------------------------------------------------------------
 # Page config
@@ -29,6 +30,8 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
+st.html(inject_theme("mansion"))
+st.html(decoration_markup("mansion"))
 st.title("🕯️ Haunted Mansion Planner")
 st.caption("A candlelit ritual plan for every project step.")
 

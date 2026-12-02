@@ -18,3 +18,10 @@ app-one/app.py - Removed uploads, sample-data reads, and JSON downloads; added b
 app-two/app.py - Removed uploads, sample-data reads, and JSON downloads; added browser save/restore/forget controls.
 tests/test_editing.py - Added serialization, round-trip, accent, empty, corrupted, and unknown-dependency validation tests.
 tests/test_app_units.py - Updated app regression coverage for browser-only storage and removed upload/download UI.
+halloween_ui/theme.py - Added the single shared Halloween CSS/decoration engine with library and mansion variants.
+halloween_ui/__init__.py - Exported the Halloween theme helper functions.
+app-one/app.py - Installed the library-variant immersive theme and hero decorations.
+app-two/app.py - Installed the mansion-variant immersive theme and hero decorations.
+tests/test_theme.py - Added safety, reduced-motion, and variant-difference tests for the Halloween theme.
+README.md - Added live-demo placeholders, one-minute app examples, browser-saving guidance, and a design note.
+docs/devpost-notes.md - Added ready-to-paste Devpost testing instructions with live-link placeholders and examples.

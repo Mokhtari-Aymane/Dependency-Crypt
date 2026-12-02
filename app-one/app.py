@@ -14,8 +14,11 @@ if str(_root) not in sys.path:
     sys.path.insert(0, str(_root))
 
 import skeleton
+from halloween_ui.theme import decoration_markup, inject_theme
 
 st.set_page_config(page_title="Haunted Library", page_icon="🎃", layout="wide")
+st.html(inject_theme("library"))
+st.html(decoration_markup("library"))
 st.title("🎃 Haunted Library")
 st.caption("Where courses become spells in the university spellbook.")
 

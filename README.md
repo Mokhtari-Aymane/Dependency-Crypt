@@ -15,6 +15,51 @@ Both apps are pure Python + Streamlit frontends. All graph logic lives exclusive
 
 ---
 
+## Live demo
+
+- **Haunted Library (app one):** <PASTE APP ONE URL HERE>
+- **Haunted Mansion Planner (app two):** <PASTE APP TWO URL HERE>
+
+The apps are hosted on Streamlit Community Cloud, which puts free apps to sleep after a period of inactivity. If you see a sleep screen, click "Yes, get this app back up!" and wait about a minute.
+
+---
+
+## Try it in 1 minute
+
+### Haunted Library
+
+In "📚 Spellbook courses", type these three courses:
+
+1. **Foundations**
+2. **Data Structures**
+3. **Algorithms**
+
+For **Algorithms**, select **Foundations** and **Data Structures** as prerequisites. Open "🧭 Spell path", choose Algorithms, and see the prerequisite path and total credits.
+
+### Haunted Mansion Planner
+
+In "🏚️ My haunted project", enter these three project steps:
+
+1. **Project Kickoff**
+2. **Gather Requirements**
+3. **Build Prototype**
+
+For **Gather Requirements**, select **Project Kickoff** as a dependency. For **Build Prototype**, select **Gather Requirements** as a dependency. Open "📜 The full schedule" to see the result.
+
+---
+
+## Your data
+
+All entries come from the forms in the apps; no sample or uploaded data is loaded automatically. Use **Save in this browser** to store entries only on that device and browser. Use **Forget saved data** to remove the saved copy. Clearing your browser data deletes saved entries, and private windows or other browsers do not share them.
+
+---
+
+## Design note
+
+HTML and CSS are used for visual design only. All HTML and CSS are contained in `halloween_ui/theme.py`, while all application logic and functionality are written in Python and Streamlit widgets. HTML and CSS for design were allowed by the course instructor.
+
+---
+
 ## 🗂️ Project Structure
 
 ```text
