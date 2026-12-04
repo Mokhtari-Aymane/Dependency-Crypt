@@ -19,6 +19,7 @@ Both apps are pure Python + Streamlit frontends. All graph logic lives exclusive
 
 - **Haunted Library (app one): https://haunted-library.streamlit.app/
 - **Haunted Mansion Planner (app two): https://the-haunted-mansion.streamlit.app/
+- **Youtube presentation : https://www.youtube.com/watch?v=ci9K8cP3kTo
 
 The apps are hosted on Streamlit Community Cloud, which puts free apps to sleep after a period of inactivity. If you see a sleep screen, click "Yes, get this app back up!" and wait about a minute.
 
