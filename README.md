@@ -17,8 +17,8 @@ Both apps are pure Python + Streamlit frontends. All graph logic lives exclusive
 
 ## Live demo
 
-- **Haunted Library (app one):** <PASTE APP ONE URL HERE>
-- **Haunted Mansion Planner (app two):** <PASTE APP TWO URL HERE>
+- **Haunted Library (app one): https://haunted-library.streamlit.app/
+- **Haunted Mansion Planner (app two): https://the-haunted-mansion.streamlit.app/
 
 The apps are hosted on Streamlit Community Cloud, which puts free apps to sleep after a period of inactivity. If you see a sleep screen, click "Yes, get this app back up!" and wait about a minute.
 
@@ -84,7 +84,7 @@ Dependency-Crypt/
 │   ├── test_plan.py
 │   ├── test_validation.py
 │   └── test_properties.py
-├── .kiro/                 # Kiro specs, steering files, and automation hooks
+├── .kiro/                 # Kiro specs and steering files, 
 ├── requirements.txt       # Production dependencies (streamlit)
 ├── requirements-dev.txt   # Development dependencies (pytest, hypothesis)
 ├── pytest.ini             # Test configuration
