@@ -71,12 +71,11 @@ Dependency-Crypt/
 │   │                      #   bottleneck, analyze, delay_effect, explain, plan
 │   └── _export.py         # to_dot (Graphviz DOT output)
 ├── app-one/               # Course Prerequisite Explorer (Streamlit)
-│   ├── app.py
-│   ├── courses.json       # Sample curriculum
-│   └── courses_cursed.json  # Sample with a cycle (for demo)
+│   └──  app.py
+│  
 ├── app-two/               # Haunted Project Planner (Streamlit)
-│   ├── app.py
-│   └── tasks.json         # Sample project task list
+│   └──  app.py
+│    
 ├── tests/                 # pytest + Hypothesis test suite
 │   ├── test_models.py
 │   ├── test_algorithms.py
