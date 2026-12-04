@@ -2,8 +2,8 @@
 
 Live links:
 
-- **Haunted Library (app one):** <PASTE APP ONE URL HERE>
-- **Haunted Mansion Planner (app two):** <PASTE APP TWO URL HERE>
+- **Haunted Library (app one): https://haunted-library.streamlit.app/
+- **Haunted Mansion Planner (app two): https://the-haunted-mansion.streamlit.app/
 
 No login is needed.
 
