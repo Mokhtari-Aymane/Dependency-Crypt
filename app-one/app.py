@@ -53,14 +53,14 @@ if st.sidebar.button("Save in this browser"):
     st.session_state["courses_saved_status"] = (
         f"Saved in this browser at {datetime.now().strftime('%H:%M')}"
     )
-    st.sidebar.toast("Course spellbook saved in this browser.", icon="💾")
+    st.toast("Course spellbook saved in this browser.", icon="💾")
 if st.sidebar.button("Forget saved data"):
     browser_storage.deleteItem(
         "dependency_crypt_courses",
         key="forget_courses",
     )
     st.session_state["courses_saved_status"] = "Not saved yet"
-    st.sidebar.toast("Saved course data was forgotten.", icon="👻")
+    st.toast("Saved course data was forgotten.", icon="👻")
 st.sidebar.caption(st.session_state["courses_saved_status"])
 st.sidebar.caption(
     "Saved only on this device and browser. "
