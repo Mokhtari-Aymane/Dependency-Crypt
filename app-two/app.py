@@ -69,14 +69,14 @@ if st.sidebar.button("Save in this browser"):
     st.session_state["tasks_saved_status"] = (
         f"Saved in this browser at {datetime.now().strftime('%H:%M')}"
     )
-    st.sidebar.toast("Project ritual saved in this browser.", icon="💾")
+    st.toast("Project ritual saved in this browser.", icon="💾")
 if st.sidebar.button("Forget saved data"):
     browser_storage.deleteItem(
         "dependency_crypt_project",
         key="forget_project",
     )
     st.session_state["tasks_saved_status"] = "Not saved yet"
-    st.sidebar.toast("Saved project data was forgotten.", icon="👻")
+    st.toast("Saved project data was forgotten.", icon="👻")
 st.sidebar.caption(st.session_state["tasks_saved_status"])
 st.sidebar.caption(
     "Saved only on this device and browser. "
